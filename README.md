@@ -30,5 +30,14 @@ Analyze survey data to identify trends in age groups, education levels, employme
 - Graduates show higher employment rates.
 - HSC respondents show higher unemployment.
 
+## Project Files
+
+- survey_analysis.ipynb : Complete analysis notebook
+- naye_pankh_survey.xlsx : Survey dataset
+- age_group.png : Age group distribution chart
+- gender.png : Gender distribution chart
+- emp_status.png : Employment status chart
+- interested_skills.png : Skill preference chart
+
 ## Author
 Komal Pokale
